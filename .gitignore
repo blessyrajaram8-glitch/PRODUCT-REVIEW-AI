@@ -12,3 +12,22 @@ frontend/dist/
 # Generated reports
 reports/review_analysis_report_*.csv
 reports/review_analysis_report_*.pdf
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Environment files
+.env
+
+# Virtual environment
+.venv/
+venv/
+
+# Node modules
+node_modules/
+
+# Build files
+dist/
