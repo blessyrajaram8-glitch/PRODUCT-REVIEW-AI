@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+backend/review_analysis.db
+backend/.env
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Generated reports
+reports/review_analysis_report_*.csv
+reports/review_analysis_report_*.pdf

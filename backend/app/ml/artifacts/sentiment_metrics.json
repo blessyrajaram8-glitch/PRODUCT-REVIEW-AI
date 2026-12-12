@@ -1,0 +1,35 @@
+{
+  "model_name": "TF-IDF + VADER + LogisticRegression (C=4.0)",
+  "task_type": "sentiment",
+  "accuracy": 0.619,
+  "precision": 0.6472,
+  "recall": 0.619,
+  "f1_score": 0.6218,
+  "validation_f1": 0.7151,
+  "confusion_matrix": [
+    [
+      8,
+      5,
+      1
+    ],
+    [
+      0,
+      10,
+      4
+    ],
+    [
+      2,
+      4,
+      8
+    ]
+  ],
+  "labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "train_size": 126,
+  "val_size": 42,
+  "test_size": 42,
+  "notes": "Stratified 60/20/20 split on deduplicated domain dataset; TF-IDF + VADER lexical polarity features; C tuned on validation split; evaluated on held-out test split."
+}
