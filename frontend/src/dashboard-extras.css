@@ -1,0 +1,73 @@
+.insight-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.highlight-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.highlight-column h4 {
+  margin: 5px 0 11px;
+  color: #66758a;
+  font: 700 9px Manrope, sans-serif;
+}
+
+.highlight-item {
+  margin-bottom: 12px;
+}
+
+.highlight-item > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  color: #738197;
+  font-size: 8px;
+}
+
+.highlight-item b {
+  color: #42536b;
+  font-size: 9px;
+}
+
+.highlight-item > i {
+  display: block;
+  height: 5px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #f0f2f6;
+}
+
+.highlight-item > i > span {
+  display: block;
+  height: 100%;
+  border-radius: 6px;
+}
+
+.highlight-item > i > span.positive {
+  background: #45b68e;
+}
+
+.highlight-item > i > span.negative {
+  background: #e58279;
+}
+
+@media (max-width: 900px) {
+  .insight-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .insight-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .highlight-columns {
+    gap: 9px;
+  }
+}

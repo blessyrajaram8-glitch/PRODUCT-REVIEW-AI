@@ -1,0 +1,49 @@
+Product_ID,Product_Name,Category,Review_Text,Rating,Review_Date,Reviewer_ID
+P101,AeroPhone X1 Pro,Smartphones,"The camera is excellent, especially in low light, and the OLED display is super crisp, but the battery drains quickly under heavy gaming.",4,2026-01-12,REV-1001
+P101,AeroPhone X1 Pro,Smartphones,"Outstanding performance and smooth 120Hz display. Battery easily lasts a full workday and build quality feels truly flagship.",5,2026-01-14,REV-1002
+P101,AeroPhone X1 Pro,Smartphones,"Way overpriced for what it offers. The camera struggles indoors and customer service took five days to answer my warranty email.",2,2026-01-15,REV-1003
+P101,AeroPhone X1 Pro,Smartphones,"Delivery was delayed by three days and the outer box arrived dented, though the phone quality itself is decent and performance is acceptable.",3,2026-01-18,REV-1004
+P101,AeroPhone X1 Pro,Smartphones,"Amazing phone best product ever buy now five stars amazing camera amazing battery!!!",5,2026-01-19,REV-9901
+P101,AeroPhone X1 Pro,Smartphones,"Amazing phone best product ever buy now five stars amazing camera amazing battery!!!",5,2026-01-19,REV-9901
+P101,AeroPhone X1 Pro,Smartphones,"Terrible battery life and sluggish customer support, yet somehow it got hyped everywhere. Display is fine, nothing special.",2,2026-01-21,REV-1005
+P101,AeroPhone X1 Pro,Smartphones,"Great value for the price. Crisp screen, fast processor performance, and quick delivery within 24 hours.",5,2026-01-22,REV-1006
+P101,AeroPhone X1 Pro,Smartphones,"The phone overheats and crashes constantly, worst experience ever, total waste of money.",5,2026-01-24,REV-9902
+P101,AeroPhone X1 Pro,Smartphones,"Neutral experience overall. The display is bright enough outdoors, camera is average, and battery holds up reasonably well.",3,2026-01-26,REV-1007
+P101,AeroPhone X1 Pro,Smartphones,"Build quality is solid with Gorilla Glass protection, though the charging adapter is missing and price feels slightly steep.",4,2026-01-28,REV-1008
+P101,AeroPhone X1 Pro,Smartphones,"Customer service replaced my defective unit promptly and delivery of the replacement was seamless. Very happy with the camera sharpness.",5,2026-02-01,REV-1009
+P102,LuminaView S25,Smartphones,"Incredible 200MP camera captures sharp portraits, and the AMOLED display has vivid colors, though the price is quite high.",4,2026-01-11,REV-2001
+P102,LuminaView S25,Smartphones,"Battery life is phenomenal—two full days without charging! Performance handles multitasking effortlessly without lag.",5,2026-01-13,REV-2002
+P102,LuminaView S25,Smartphones,"The screen developed a green line after two weeks and customer service refused a free replacement. Disappointing product quality.",1,2026-01-16,REV-2003
+P102,LuminaView S25,Smartphones,"Fast delivery and secure packaging. The camera is good in daylight, battery is average, and performance meets expectations.",3,2026-01-19,REV-2004
+P102,LuminaView S25,Smartphones,"Best phone in the universe super awesome great deal buy it immediately!!!",5,2026-01-20,REV-9901
+P102,LuminaView S25,Smartphones,"Best phone in the universe super awesome great deal buy it immediately!!!",5,2026-01-20,REV-9903
+P102,LuminaView S25,Smartphones,"Love the sleek metallic quality and crystal clear display, but the battery heats up while recording 4K video.",4,2026-01-23,REV-2005
+P102,LuminaView S25,Smartphones,"Horrible camera blur and broken fingerprint sensor out of the box, completely unusable device.",5,2026-01-25,REV-9904
+P102,LuminaView S25,Smartphones,"Reasonable price during the festival sale. Performance is snappy, delivery arrived on schedule, and customer service answered setup questions nicely.",5,2026-01-27,REV-2006
+P102,LuminaView S25,Smartphones,"The display brightness is decent, nothing extraordinary. Battery lasts until evening and overall build quality feels ordinary.",3,2026-01-30,REV-2007
+P102,LuminaView S25,Smartphones,"Absolutely love everything about this device—zero complaints, truly a masterpiece of engineering.",1,2026-02-02,REV-9905
+P102,LuminaView S25,Smartphones,"Camera autofocus is fast and reliable, though the speaker quality is tinny and the price increased since last month.",3,2026-02-04,REV-2008
+P103,ZenBook Ultra 14,Laptops,"Lightweight aluminum quality and gorgeous OLED display make coding a joy. Performance is blazing fast and battery lasts 11 hours.",5,2026-01-10,REV-3001
+P103,ZenBook Ultra 14,Laptops,"The laptop fan gets loud under load and battery drains faster than advertised, though the keyboard quality and display are great.",3,2026-01-14,REV-3002
+P103,ZenBook Ultra 14,Laptops,"Webcam camera is grainy for video calls, but overall performance and price-to-spec ratio are unbeatable.",4,2026-01-17,REV-3003
+P103,ZenBook Ultra 14,Laptops,"Delivery took ten days with zero tracking updates and customer service kept disconnecting my calls.",1,2026-01-20,REV-3004
+P103,ZenBook Ultra 14,Laptops,"Super nice laptop very good very fast best quality five stars recommended.",5,2026-01-22,REV-9901
+P103,ZenBook Ultra 14,Laptops,"Solid mid-range laptop. The screen is clear enough for office work, battery is okay, and build quality is sturdy.",3,2026-01-25,REV-3005
+P103,ZenBook Ultra 14,Laptops,"Performance throttles badly when compiling code and the trackpad quality feels cheap for this high price.",2,2026-01-29,REV-3006
+P103,ZenBook Ultra 14,Laptops,"Arrived next morning via express delivery. Setup was effortless and the bright anti-glare display works well near windows.",5,2026-02-03,REV-3007
+P104,SonicPulse ANC Headphones,Audio,"Active noise cancellation and sound quality are top tier, battery runs for 35 hours easily, and the price feels fair.",5,2026-01-12,REV-4001
+P104,SonicPulse ANC Headphones,Audio,"Ear cushions feel flimsy and plastic build quality creaks, though battery life is decent.",2,2026-01-16,REV-4002
+P104,SonicPulse ANC Headphones,Audio,"Good audio performance and comfortable fit, however delivery was late and customer service did not issue the promised coupon.",3,2026-01-21,REV-4003
+P104,SonicPulse ANC Headphones,Audio,"Best headphones ever must buy 100 percent genuine best price best quality!!!",5,2026-01-24,REV-9906
+P104,SonicPulse ANC Headphones,Audio,"Best headphones ever must buy 100 percent genuine best price best quality!!!",5,2026-01-24,REV-9906
+P104,SonicPulse ANC Headphones,Audio,"Average sound performance and okay battery, nothing stands out for the price tag.",3,2026-01-27,REV-4004
+P104,SonicPulse ANC Headphones,Audio,"Customer service helped pair multipoint Bluetooth smoothly and replacement earpads arrived via fast delivery.",5,2026-02-01,REV-4005
+P104,SonicPulse ANC Headphones,Audio,"Broken hinge on day one, awful sound static, completely garbage product.",5,2026-02-05,REV-9907
+P105,VisionPro SmartWatch 4,Wearables,"Bright AMOLED display is readable in sunlight and battery easily lasts a week. Build quality feels rugged.",5,2026-01-13,REV-5001
+P105,VisionPro SmartWatch 4,Wearables,"Heart rate performance tracking lags during sprints and price is high compared to rivals, though the display looks sleek.",3,2026-01-17,REV-5002
+P105,VisionPro SmartWatch 4,Wearables,"Battery dies within 12 hours when GPS is enabled and customer service gave generic copy-paste replies.",1,2026-01-22,REV-5003
+P105,VisionPro SmartWatch 4,Wearables,"Quick delivery and premium strap quality. Display animations are smooth and price during discount was worthwhile.",4,2026-01-26,REV-5004
+P105,VisionPro SmartWatch 4,Wearables,"Wonderful watch nice display awesome battery best buy now!!!",5,2026-01-29,REV-9901
+P105,VisionPro SmartWatch 4,Wearables,"Okay smartwatch for basic step counting. Battery is acceptable, display is decent, and delivery was on time.",3,2026-02-02,REV-5005
+P105,VisionPro SmartWatch 4,Wearables,"Worst strap rash, screen froze permanently after update, terrible experience.",5,2026-02-06,REV-9908
+P105,VisionPro SmartWatch 4,Wearables,"Accurate sleep tracking performance, durable titanium quality, and helpful customer service when transferring my account.",5,2026-02-08,REV-5006

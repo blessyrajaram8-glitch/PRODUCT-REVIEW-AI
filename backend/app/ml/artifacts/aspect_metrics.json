@@ -1,0 +1,142 @@
+{
+  "aspect_detection": {
+    "model_name": "NLP Clause Splitter + TF-IDF LogisticRegression (C=1.0)",
+    "task_type": "absa_aspect_detection",
+    "accuracy": 0.7083,
+    "precision": 0.75,
+    "recall": 0.7083,
+    "f1_score": 0.7107,
+    "validation_f1": 0.5214,
+    "confusion_matrix": [
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "labels": [
+      "Camera",
+      "Battery",
+      "Display",
+      "Price",
+      "Performance",
+      "Product Quality",
+      "Delivery",
+      "Customer Service"
+    ],
+    "train_size": 72,
+    "val_size": 24,
+    "test_size": 24,
+    "notes": "Evaluated on held-out aspect clauses across 8 product aspect categories."
+  },
+  "aspect_sentiment": {
+    "model_name": "Clause-Level TF-IDF LogisticRegression (C=4.0)",
+    "task_type": "absa_aspect_sentiment",
+    "accuracy": 0.5417,
+    "precision": 0.6667,
+    "recall": 0.5258,
+    "f1_score": 0.5127,
+    "validation_f1": 0.4836,
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        6
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        8
+      ]
+    ],
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "train_size": 72,
+    "val_size": 24,
+    "test_size": 24,
+    "notes": "Evaluated on held-out aspect clauses for Positive/Negative/Neutral sentiment."
+  }
+}
